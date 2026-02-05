@@ -1,5 +1,8 @@
 {
   "buildCommand": "npm run build",
+  "outputDirectory": "dist/client",
   "framework": "tanstack-start",
-  "regions": ["iad1"]
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }

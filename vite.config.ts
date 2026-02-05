@@ -17,7 +17,7 @@ const config = defineConfig({
     }),
     tailwindcss(),
     tanstackStart({
-      preset: 'vercel',
+      static: true,
     }),
     viteReact(),
   ],
