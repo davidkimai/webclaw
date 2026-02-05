@@ -1,3 +1,7 @@
 import { createRequestHandler } from "@tanstack/react-start/server"
 
-export default createRequestHandler()
+export default createRequestHandler({
+  getLoadContext() {
+    return {}
+  }
+})
